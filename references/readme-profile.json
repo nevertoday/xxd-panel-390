@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 390｜Crayon Side-Eye Doodle: keeps the photograph in the upper half and turns its subject and one characteristic object into a small, single-colour crayon doodle on warm white below. The subject becomes a few large simplified shapes, half hidden behind the object, with a tiny anthropomorphic prop conveying its disgust; wobbly broken outlines, heavy shadow-side hatching and pale off-register fills use the brightest saturated colour in the photo with a pale tint. A centred cluster leaves broad empty margins, with more space above than below, and one heavy short line of deadpan inner speech beneath the drawing, named after a concrete object, action or place in the photo. Text may be in any language, with Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-390 or asks for a crayon doodle, a disgusted subject-and-prop drawing or a sparse two-part humour poster from a photo.",
+  "short_description": "嫌弃蜡笔画：把照片主体和一件物品画成带嫌弃心声的稚拙涂鸦",
+  "zh-CN": {
+    "name": "嫌弃蜡笔画",
+    "tagline": "上半保留照片，下半把主体和一件物品画成嫌弃涂鸦。",
+    "look": "上半是原照片，下半换成暖白底上的单色蜡笔涂鸦。主体和一件典型物品被概括成几个大形，主体半藏在物品后，拟人化的小道具露出嫌弃；轮廓用抖动、断续的单线勾出，阴影一侧加重排线，浅色平涂只在局部垫底，并与线稿错开。线条和文字取自照片里最鲜亮的高纯色，再配它的浅淡色。图文收在下半中央的一小簇，四周留宽，天头更大；画下方有一行粗重短句，是主体的嫌弃心声，标题取自照片里的具体物件、动作或地点。",
+    "traits": [
+      "蜡笔抖线与断续轮廓",
+      "局部错位浅色垫底",
+      "主体半藏在物件后",
+      "拟人小道具显出嫌弃",
+      "中央小簇与宽留白"
+    ],
+    "good": [
+      "主体和一件物品都清楚的照片：窗边的猫和窗、椅子旁的植物",
+      "单个食物或饮品及其器皿：橙片和盘子、一杯茶",
+      "有明确动作或地点的小场景：雨中撑伞、院里的自行车"
+    ],
+    "poor": [
+      "主体或代表性物件难以辨认的杂乱照片",
+      "必须保留细节、真实质感或多个主体互动的需求",
+      "需要满版装饰、复杂背景或长篇文字的画面"
+    ]
+  },
+  "en": {
+    "name": "Crayon Side-Eye",
+    "tagline": "Keeps the photo above and turns its subject and a prop into a dismissive doodle below.",
+    "look": "The upper half remains a photograph; below it, a single-colour crayon doodle sits on warm white. The subject and one characteristic object become a few big shapes, with the subject half hidden behind the object and a small anthropomorphic prop looking unimpressed. Wobbly broken single-line contours, heavier hatching on the shadow side and pale partial fills shifted away from the line work use the photo’s brightest saturated colour and a pale tint of it. The drawing and one heavy short line of deadpan inner speech form a small centred cluster with broad margins and more room above; the title names a concrete object, action or place from the photo.",
+    "traits": [
+      "Wobbly broken crayon lines",
+      "Partial off-register pale fills",
+      "Subject half hidden by a prop",
+      "Disapproving anthropomorphic prop",
+      "Small cluster with wide margins"
+    ],
+    "good": [
+      "A clear subject with a characteristic object: a cat by a window, a chair beside a plant",
+      "One food or drink with its vessel: orange slices on a plate, a cup of tea",
+      "A legible action or setting: a person with an umbrella, a bicycle in a courtyard"
+    ],
+    "poor": [
+      "Cluttered photos where the subject or its defining object is hard to pick out",
+      "Requests to preserve fine detail, realistic texture or several interacting subjects",
+      "Requests for a full-bleed scene, elaborate background or long copy"
+    ]
+  },
+  "ja": {
+    "name": "クレヨンの不機嫌絵",
+    "tagline": "写真を上に残し、主体と小道具を不機嫌な落書きにします。",
+    "look": "上半分には写真が残り、下半分には暖かみのある白地に単色のクレヨン画が描かれます。主体と特徴的な小道具を大きな形にまとめ、主体は小道具の後ろに半分隠れ、擬人化した小物が不満げな表情を見せます。輪郭は揺れた途切れがちな一本線で描き、影側には濃いハッチングを加え、淡い塗りは一部だけ線からずらして置きます。色は写真の最も鮮やかな色とその淡色を使います。絵と太く短いぼやきの一文は下半分の中央に小さくまとまり、周囲に広い余白があり、上の余白は下より大きくなります。題は写真に写る具体的な物、動作、場所から選びます。",
+    "traits": [
+      "揺れたクレヨンの途切れ線",
+      "部分的にずれた淡色の塗り",
+      "小道具の後ろに半分隠れる主体",
+      "不満げな擬人化小物",
+      "中央の小さなまとまりと広い余白"
+    ],
+    "good": [
+      "主体と特徴的な小道具が見分けやすい写真：窓辺の猫と窓、椅子と植物",
+      "食べ物や飲み物と器が一つずつ写る写真：皿のオレンジ、茶碗の一杯",
+      "動作や場所が伝わる小場面：傘を差す人、庭の自転車"
+    ],
+    "poor": [
+      "主体や特徴的な小道具を見つけにくい雑然とした写真",
+      "細部や写実的な質感、複数の主体のやり取りを残したい場合",
+      "画面いっぱいの背景や複雑な装飾、長い文章が必要な場合"
+    ]
+  },
+  "ko": {
+    "name": "심드렁 크레용 낙서",
+    "tagline": "위에는 사진을 남기고 아래에는 주체와 소품을 심드렁한 낙서로 그립니다.",
+    "look": "위쪽 절반은 사진으로 남고 아래쪽에는 따뜻한 흰 바탕의 단색 크레용 낙서가 놓입니다. 주체와 특징적인 소품을 큰 형태 몇 개로 단순화하고, 주체는 소품 뒤에 반쯤 숨으며 의인화된 작은 소품이 못마땅한 표정을 짓습니다. 윤곽은 흔들리고 끊기는 한 줄 선으로 그리고, 그림자 쪽은 진한 빗금으로 강조하며, 옅은 단색 면은 일부에만 선과 어긋나게 깔립니다. 사진에서 가장 선명한 고채도 색과 그 옅은 색조를 선과 글자에 함께 씁니다. 그림과 굵고 짧은 한 줄 속말은 아래쪽 중앙의 작은 덩어리로 모이고 사방에는 넓은 여백이 있으며 위쪽 여백이 더 큽니다. 제목은 사진 속 구체적인 물건이나 동작, 장소에서 가져옵니다.",
+    "traits": [
+      "흔들리고 끊기는 크레용 선",
+      "부분적으로 어긋난 옅은 색면",
+      "소품 뒤에 반쯤 숨은 주체",
+      "못마땅한 표정의 의인화 소품",
+      "중앙의 작은 묶음과 넓은 여백"
+    ],
+    "good": [
+      "주체와 특징적인 소품이 분명한 사진: 창가의 고양이와 창문, 의자와 식물",
+      "음식이나 음료와 그릇 하나가 함께 보이는 사진: 접시의 오렌지, 찻잔",
+      "동작이나 장소가 읽히는 작은 장면: 우산 쓴 사람, 안뜰의 자전거"
+    ],
+    "poor": [
+      "주체나 대표 소품을 알아보기 어려운 복잡한 사진",
+      "세부 묘사와 사실적인 질감, 여러 주체의 상호작용을 보존해야 하는 경우",
+      "배경을 화면 가득 채우거나 복잡한 장식과 긴 문구가 필요한 경우"
+    ]
+  },
+  "ar": {
+    "name": "خربشة الشمع المتبرّمة",
+    "tagline": "يُبقي الصورة في الأعلى ويحوّل العنصر وغرضاً معه إلى خربشة متبرّمة في الأسفل.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، بينما يحمل النصف السفلي خربشة أحادية اللون على أرضية بيضاء دافئة. يُختزل العنصر وغرض مميز معه إلى أشكال كبيرة قليلة؛ ويختبئ العنصر خلف الغرض جزئياً، فيما يبدو غرض صغير مجسّد بملامح الاستياء. تُرسم الحدود بخط شمعي مفرد متعرج ومتقطع، وتشتد التهشيرات في جانب الظل، ولا تظهر المساحات المسطحة الفاتحة إلا جزئياً وبإزاحة عن الخطوط. يستعمل الخط والنص أشد ألوان الصورة سطوعاً وتشبعاً مع درجة فاتحة منه. تتجمع الرسمة وسطر قصير ثقيل من الحديث الداخلي الساخر في كتلة صغيرة بوسط الجزء السفلي، تحيط بها هوامش واسعة ومساحة علوية أكبر؛ ويسمّي العنوان شيئاً ملموساً أو حركة أو مكاناً في الصورة.",
+    "traits": [
+      "خطوط شمعية متعرجة ومتقطعة",
+      "مساحات فاتحة جزئية ومنزاحة",
+      "عنصر يختبئ خلف غرض",
+      "غرض مجسّد بملامح مستاءة",
+      "كتلة وسطية صغيرة وهوامش واسعة"
+    ],
+    "good": [
+      "صورة يظهر فيها العنصر وغرضه المميز بوضوح: قطة عند نافذة، كرسي بجوار نبتة",
+      "طعام أو شراب مع إنائه: شرائح برتقال على طبق، كوب شاي",
+      "مشهد صغير واضح الحركة أو المكان: شخص بمظلة، دراجة في فناء"
+    ],
+    "poor": [
+      "صور مزدحمة يصعب فيها تمييز العنصر أو الغرض الدال عليه",
+      "طلبات الحفاظ على التفاصيل الدقيقة أو الملمس الواقعي أو تفاعل عدة عناصر",
+      "طلبات خلفية تملأ الصورة أو زخارف معقدة أو نص طويل"
+    ]
+  }
+}
